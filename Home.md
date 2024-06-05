@@ -1,0 +1,3 @@
+Welcome to the xfce-winxp-tc wiki!
+
+Don't mind me, just toying with the Wiki feature...
