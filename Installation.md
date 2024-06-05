@@ -4,6 +4,8 @@ If you're on Arch Linux, there is the AUR repo (thanks to [@SelfRef](https://git
 
 Otherwise you have just the one option: you'll need to build from source. It's not as scary as it sounds! It used to be awful, but I have worked on simplifying this process so in just a few commands you'll have everything compiled and packaged for your distro.
 
+* [Install from compiled sources](https://github.com/rozniak/xfce-winxp-tc/wiki/Install-from-compiled-sources)
+
 Worst case scenario, if the steps don't work for you or you're really stuck - I won't bite your head off if you [raise an issue](https://github.com/rozniak/xfce-winxp-tc/issues) or email me. :grin: 
 
 ## Post-install config
