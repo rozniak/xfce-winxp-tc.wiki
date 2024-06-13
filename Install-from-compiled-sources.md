@@ -32,7 +32,7 @@ There is an order to installing the packages, some of them depend on each other 
 
 You can use the following to install everything - essentially install the libraries in order, then install the whole lot:
 ```
-for lib in 'comgtk' 'shcommon' 'registry' 'shelldpa' 'shlang' 'winbrand' 'sndapi' 'comctl' 'exec' 'msgina' 'shellext' 'shell'
+for lib in 'comgtk' 'shcommon' 'syscfg' 'registry' 'shelldpa' 'shlang' 'winbrand' 'sndapi' 'comctl' 'exec' 'msgina' 'shellext' 'shell'
 do
     find . -type f -iname "*${lib}.*" -exec sudo <pkgmgr command> '{}' \;
 done
