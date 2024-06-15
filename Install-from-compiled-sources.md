@@ -5,6 +5,8 @@ Obviously different distros come with different things pre-installed - so there 
 
 For RPM based distros, you also need `rpmdevtools`.
 
+For Alpine Linux, you also need `abuild` and `build-base`.
+
 ## Installing build-time dependencies
 The `/packaging/chkdeps.sh` script will identify the packages you need to install on your distro in order to compile the project. You can bung this in a one-liner to install it all in your package manager like so:
 
