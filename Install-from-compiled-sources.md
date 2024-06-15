@@ -42,7 +42,10 @@ find . -type f -exec sudo <pkgmgr command> '{}' \;
 
 In this case `<pkgmgr command>` is for installing a local package. On Arch this would be `pacman -U` for example.
 
-**Void Linux users! Hello again - this time you need to specify the repo when you install, so your `<pkgmgr command>` will be `xbps-install --repository=$PWD`**
+**Void Linux users! Hello again - you actually want to run this command:**
+```
+sudo xbps-install --repository=$PWD -y $(xbps-query --repository=$PWD --search wintc | cut -d' ' -f2 | tr '\n' ' ')
+```
 
 ## Configuring your setup
 Now the packages are installed, you will need to configure your system to actually make use of them.
