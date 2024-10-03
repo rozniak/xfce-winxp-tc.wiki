@@ -16,6 +16,7 @@ Feast your eyes on this!
 - [Developer Handbook](https://github.com/rozniak/xfce-winxp-tc/wiki/Developer-Handbook)
   - Project Basics
     - [Repo structure and build TL;DR](https://github.com/rozniak/xfce-winxp-tc/wiki/Repo-structure-and-build-TL;DR)
+    - [Components explained](https://github.com/rozniak/xfce-winxp-tc/wiki/Components-explained)
     - [Getting started with editing the source](https://github.com/rozniak/xfce-winxp-tc/wiki/Getting-started-with-editing-the-source)
 
 ## Didn't find what you're looking for?
