@@ -1,4 +1,5 @@
 - [Home](https://github.com/rozniak/xfce-winxp-tc/wiki/Home)
+  - [Project progress and status](https://github.com/rozniak/xfce-winxp-tc/wiki/Project-progress-and-status)
 - [Installation](https://github.com/rozniak/xfce-winxp-tc/wiki/Installation)
   - [Install from compiled sources](https://github.com/rozniak/xfce-winxp-tc/wiki/Install-from-compiled-sources)
   - [Manual configuration following install](https://github.com/rozniak/xfce-winxp-tc/wiki/Manual-configuration-following-install)
