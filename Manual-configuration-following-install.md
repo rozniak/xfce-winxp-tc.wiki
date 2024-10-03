@@ -30,6 +30,10 @@ Thank you to [@acdavit](https://github.com/acdavit) for contributing steps (via 
   - Add new¬
     - Name: `WinTC Taskband` (up to you)
     - Command: `wintc-taskband`
+- Replace Win+R shortcut under `XFCE Settings > Keyboard > Application Shortcuts`
+  - Add `run`
+  - Win+R for the combo
+  - Say Yes to accept replacing the built-in XFCE launcher
 
 ## Sound theme
 - Sound theme configurable under `XFCE Settings > Settings Editor > xsettings`
