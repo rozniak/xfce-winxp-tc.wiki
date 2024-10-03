@@ -52,4 +52,4 @@ sudo xbps-install --repository=$PWD -y $(xbps-query --repository=$PWD --search w
 ## Configuring your setup
 Now the packages are installed, you will need to configure your system to actually make use of them.
 
-**TODO: Rory needs to write this section.**
+- [Manual configuration following install](https://github.com/rozniak/xfce-winxp-tc/wiki/Manual-configuration-following-install)
