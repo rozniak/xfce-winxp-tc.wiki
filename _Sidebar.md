@@ -1,6 +1,7 @@
 - [Home](https://github.com/rozniak/xfce-winxp-tc/wiki/Home)
 - [Installation](https://github.com/rozniak/xfce-winxp-tc/wiki/Installation)
   - [Install from compiled sources](https://github.com/rozniak/xfce-winxp-tc/wiki/Install-from-compiled-sources)
+  - [Manual configuration following install](https://github.com/rozniak/xfce-winxp-tc/wiki/Manual-configuration-following-install)
 - [Developer Handbook](https://github.com/rozniak/xfce-winxp-tc/wiki/Developer-Handbook)
   - Project Basics
     - [Repo structure and build TL;DR](https://github.com/rozniak/xfce-winxp-tc/wiki/Repo-structure-and-build-TL;DR)
