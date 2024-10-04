@@ -46,6 +46,7 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 | Standard sound theme | :green_circle: | Complete |
 | Fonts | :green_circle: | Complete |
 | Luna icon theme | :green_circle: * | Complete, but can still be improved |
+| Wallpapers | :yellow_circle: | Missing a few SKU-specific ones |
 
 ## Misc.
 | Component | ? | State |
