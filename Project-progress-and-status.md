@@ -22,9 +22,9 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 | Theme | ? | State |
 |---|---|---|
 | Windows XP style (Blue) | :yellow_circle: | GTK3 mostly complete, usable |
+| Windows XP style (Silver) | :yellow_circle: | GTK3 mostly complete, usable |
 | Professional / Watercolor | :yellow_circle: | GTK3 mostly complete, usable |
 | Windows Classic | :yellow_circle: | GTK2/3 mostly complete, usable |
-| Windows XP style (Silver) | :orange_circle: | XFWM4 decs only - not packaged |
 | Windows XP style (Olive) | :orange_circle: | XFWM4 decs only - not packaged |
 | Royale | :orange_circle: | XFWM4 decs only - not packaged |
 | Royale Noir | :orange_circle: | XFWM4 decs only - not packaged |
