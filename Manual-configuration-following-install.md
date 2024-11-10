@@ -7,6 +7,8 @@ Thank you to [@acdavit](https://github.com/acdavit) for contributing steps (via 
 - Icon theme selectable under `XFCE Settings > Appearance > Icons`
 - Change UI fonts under `XFCE Settings > Appearance > Fonts`
   - Default Font: `Tahoma Regular 8`
+  - Hinting: Full
+  - I do recommend enabling anti-aliasing, mainly because web fonts look horrific otherwise!
 - Window borders (decorations) selectable under `XFCE Settings > Window Manager > Style`
   - For *Windows XP style* variants, use Title font: `Trebuchet MS Bold 10`
   - For *Professional* or *Windows Classic* variants, use Title font: `Tahoma Bold 8`
