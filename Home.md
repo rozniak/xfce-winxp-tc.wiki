@@ -20,6 +20,7 @@ Feast your eyes on this!
     - [Repo structure and build TL;DR](https://github.com/rozniak/xfce-winxp-tc/wiki/Repo-structure-and-build-TL;DR)
     - [Components explained](https://github.com/rozniak/xfce-winxp-tc/wiki/Components-explained)
     - [Getting started with editing the source](https://github.com/rozniak/xfce-winxp-tc/wiki/Getting-started-with-editing-the-source)
+    - [Debugging tips](https://github.com/rozniak/xfce-winxp-tc/wiki/Debugging-tips)
 
 ## Didn't find what you're looking for?
 Feel free to [raise an issue](https://github.com/rozniak/xfce-winxp-tc/issues) if you expected something to be explained here, or if you just have the raw burning desire to ask anyway.
