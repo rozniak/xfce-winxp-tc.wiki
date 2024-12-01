@@ -35,11 +35,11 @@ Some bugs require a deeper dive into the libraries being called, like WNCK or GT
 ### GTK3
 Sometimes it can be unclear from GTK documentation why something has blown up or simply isn't working. In fact... the documentation on actually compiling GTK3 with debug options seems to be out of date funnily enough. This is my process for getting tracing out of GTK3:
 
-- Clone down GTK from upstream `https://gitlab.gnome.org/GNOME/gtk`
+- Clone down GTK from upstream `git clone https://gitlab.gnome.org/GNOME/gtk`
 - Check what version of GTK you're on locally
   - Eg. for Debian, do `apt list --installed | grep gtk-3` and see that it's something like `3.24.38`
 - Checkout the tag for that version, eg. `git checkout 3.24.38`
-- Compile and install a debug build (slightly modified steps from GTK's `INSTALL.md`:
+- Compile and install a debug build (slightly modified steps from GTK's `INSTALL.md`):
   - `meson setup -Ddebug=true _build`
     - Reconfigure existing build dir with `meson setup --reconfigure -Ddebug=true _build`
     - **Double check** the paths it says it's gonna use as an install dir, ensure they are pointing at `/usr/local`!
