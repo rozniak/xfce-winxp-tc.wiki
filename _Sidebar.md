@@ -8,3 +8,4 @@
     - [Repo structure and build TL;DR](https://github.com/rozniak/xfce-winxp-tc/wiki/Repo-structure-and-build-TL;DR)
     - [Components explained](https://github.com/rozniak/xfce-winxp-tc/wiki/Components-explained)
     - [Getting started with editing the source](https://github.com/rozniak/xfce-winxp-tc/wiki/Getting-started-with-editing-the-source)
+    - [Debugging tips](https://github.com/rozniak/xfce-winxp-tc/wiki/Debugging-tips)
