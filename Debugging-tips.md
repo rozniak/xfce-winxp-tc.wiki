@@ -49,3 +49,19 @@ Sometimes it can be unclear from GTK documentation why something has blown up or
   - Eg. `LD_LIBRARY_PATH=/usr/local/lib/x86_64-linux-gnu GTK_DEBUG=actions explorer`
 
 Have a look at this page for `GTK_DEBUG` options for the various scopes: https://docs.gtk.org/gtk3/running.html#environment-variables
+
+## Testing for memory leaks - ASan
+Any incoming code changes need to be ran through ASan to capture any potential memory leak bugs.
+
+Because some third-party libraries may leak (intentionally or otherwise), it is worth defining suppressions to hide these and focus on bugs that are fixable within this codebase:
+```
+leak:libfontconfig.so
+```
+(NTS: Probably worth adding Chromium / GTK WebKit libs here because they also blast ASan output)
+
+Note that some targets have ASan disabled - distros that use `musl` (Alpine Linux and Void Linux (musl variant)) and FreeBSD. See: https://github.com/rozniak/xfce-winxp-tc/blob/master/packaging/cmake-inc/common/CMakeLists.txt
+
+With the suppressions config written somewhere, run a program like so:
+```
+LSAN_OPTIONS=suppressions=/home/coolguy/supp.txt explorer
+```
