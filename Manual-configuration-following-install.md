@@ -36,6 +36,12 @@ Thank you to [@acdavit](https://github.com/acdavit) for contributing steps (via 
   - Add `run`
   - Win+R for the combo
   - Say Yes to accept replacing the built-in XFCE launcher
+- Set up Windows key to open the Start menu under `XFCE Settings > Keyboard > Application Shortcuts`
+  - Add `wintc-taskband --start`
+  - Alt+F1 for the combo
+  - Say Yes to accept replacing the built-in XFCE launcher
+  - Install `xcape` on your distro
+  - Run `xcape -e 'Super_L=Alt_L|F1'` (doing it this way means the Windows key activates on release, otherwise it would block your ability to do `Win+R`)
 
 ## Sound theme
 - Sound theme configurable under `XFCE Settings > Settings Editor > xsettings`
