@@ -23,8 +23,8 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 |---|---|---|
 | Windows XP style (Blue) | :yellow_circle: | GTK3 mostly complete, usable |
 | Windows XP style (Silver) | :yellow_circle: | GTK3 mostly complete, usable |
-| Windows XP style (Olive Green) | :yellow_circle: | GTK3 mostly complete - usable |
-| Zune | :yellow_circle: | GTK3 mostly complete - usable |
+| Windows XP style (Olive Green) | :yellow_circle: | GTK3 mostly complete, usable |
+| Zune | :yellow_circle: | GTK3 mostly complete, usable |
 | Professional / Watercolor | :yellow_circle: | GTK3 mostly complete, usable |
 | Windows Classic | :yellow_circle: | GTK2/3 mostly complete, usable |
 | Royale | :orange_circle: | XFWM4 decs only - not packaged |
