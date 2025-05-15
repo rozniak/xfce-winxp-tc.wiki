@@ -16,6 +16,7 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 | Program | ? | State |
 |---|---|---|
 | Notepad | :yellow_circle: | Basic text editing, save/load |
+| Task Manager | :yellow_circle: | Rough process view, End Process working |
 | Paint | :orange_circle: | UI scaffolded only - not included in build targets |
 
 ## Themes
