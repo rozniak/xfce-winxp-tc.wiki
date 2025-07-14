@@ -28,21 +28,13 @@ By default this will build the project under the `xpclient-pro` SKU (Windows XP 
 ## Install the output
 Assuming everything built correctly, you should now see the `/packaging/xptc` directory. You'll find the build output under here, nested in some subdirectories related to the build tag, package format and architecture.
 
-There is an order to installing the packages, some of them depend on each other (pretty much all the programs depend on `libwintc-comgtk`).
-
 **Void Linux users! You must first index the packages with `sudo xbps-rindex -a ./*`**
 
-You can use the following to install everything - essentially install the libraries in order, then install the whole lot:
-```
-for lib in 'comgtk' 'shcommon' 'syscfg' 'registry' 'shelldpa' 'shlang' 'winbrand' 'sndapi' 'comctl' 'exec' 'msgina' 'shellext' 'shell'
-do
-    find . -type f -iname "*${lib}.*" -exec sudo <pkgmgr command> '{}' \;
-done
+Generally your package manager should take care of dependencies, so you should be able to do:
 
-find . -type f -exec sudo <pkgmgr command> '{}' \;
-```
+`sudo <pkgmgr command> ./*`
 
-In this case `<pkgmgr command>` is for installing a local package. On Arch this would be `pacman -U` for example.
+In this case `<pkgmgr command>` is for installing a local package. For example on Arch this would be `pacman -U`, on Debian it would be `apt install` (`dpkg -i` will not handle retrieving dependencies).
 
 **Void Linux users! Hello again - you actually want to run this command:**
 ```
