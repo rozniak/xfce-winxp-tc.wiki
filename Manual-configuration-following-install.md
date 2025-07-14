@@ -70,5 +70,6 @@ This project supplies a **Plymouth Theme** called `bootvid`
   - Eg. `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"`
 - Run `sudo plymouth-set-default-theme -R bootvid`
   - Important you specify `-R` as this will rebuild initrd
+- Run `sudo update-grub`
 
 **FreeBSD Users**: Plymouth is not present, I am not familiar with it really but there is a 'splash' module supposedly capable of displaying a bitmap. This project provides `/usr/local/res/bootvid.bmp` - unfortunately I have not configured this before so currently you are on your own. If anyone gets it working I would be happy to add instructions here.
