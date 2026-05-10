@@ -6,10 +6,10 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 | Component | ? | State |
 |---|---|---|
 | Run | :green_circle: | Complete |
-| Winver | :green_circle: * | Needs refactoring |
-| Desktop | :yellow_circle: | Basic windows, wallpaper support - no icons yet |
-| Taskband | :yellow_circle: | Taskbar and Start menu present, clock and volume, usable but early |
-| Explorer | :yellow_circle: | Basic file navigation, read only |
+| Winver | :green_circle: | Complete |
+| Desktop | :yellow_circle: | Basic windows, simple shell icon view, wallpaper support |
+| Taskband | :yellow_circle: | Taskbar and Start menu present, clock and volume, usable |
+| Explorer | :yellow_circle: | Basic file navigation |
 | Internet Explorer | :yellow_circle: | IE integration in explorer present, navigation only |
 
 ## Programs
@@ -53,14 +53,14 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 | Component | ? | State |
 |---|---|---|
 | Boot screen | :green_circle: | Complete - all SKUs covered |
-| Welcome screen | :yellow_circle: | Very rough, but usable |
+| Welcome screen | :green_circle: | Practically complete |
 | Classic logon | :orange_circle: | Rough, currently not in any build |
 
 ## Setup
 | Component | ? | State |
 |---|---|---|
-| Text mode | :orange_circle: | Prototype phase |
-| Bootstrapper | :orange_circle: | Prototype phase |
-| GUI mode | :orange_circle: | UI scaffolded - prototype phase |
-| OOBE | :orange_circle: | Python prototype exists, not in repo |
+| Text mode | :yellow_circle: | Early - Debian only |
+| Bootstrapper | :yellow_circle: | Early - GRUB/systemd required |
+| GUI mode | :yellow_circle: | Early - UI all present, Debian only |
+| OOBE | :yellow_circle: | Early - Debian only |
 | Upgrade phase | :red_circle: | Not started |
