@@ -7,9 +7,9 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 |---|---|---|
 | Run | :green_circle: | Complete |
 | Winver | :green_circle: | Complete |
-| Desktop | :yellow_circle: | Basic windows, simple shell icon view, wallpaper support |
-| Taskband | :yellow_circle: | Taskbar and Start menu present, clock and volume, usable |
-| Explorer | :yellow_circle: | Basic file navigation |
+| Desktop | :yellow_circle: | Mostly complete |
+| Taskband | :yellow_circle: | Mostly complete, missing Classic Start menu |
+| Explorer | :yellow_circle: | Usable - still has work required |
 | Internet Explorer | :yellow_circle: | IE integration in explorer present, navigation only |
 
 ## Programs
@@ -59,8 +59,8 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 ## Setup
 | Component | ? | State |
 |---|---|---|
-| Text mode | :yellow_circle: | Early - Debian only |
-| Bootstrapper | :yellow_circle: | Early - GRUB/systemd required |
-| GUI mode | :yellow_circle: | Early - UI all present, Debian only |
-| OOBE | :yellow_circle: | Early - Debian only |
+| Text mode | :yellow_circle: | Debian/Arch supported |
+| Bootstrapper | :yellow_circle: | GRUB, systemd/sysv supported |
+| GUI mode | :yellow_circle: | Early - UI all present |
+| OOBE | :yellow_circle: | Early |
 | Upgrade phase | :red_circle: | Not started |
