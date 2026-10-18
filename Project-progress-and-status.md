@@ -15,6 +15,7 @@ Note that obviously things completely missing, like Calculator, mean I haven't e
 ## Programs
 | Program | ? | State |
 |---|---|---|
+| Command Prompt | :green_circle: | Complete, aside from settings |
 | Notepad | :yellow_circle: | Basic text editing, save/load |
 | Task Manager | :yellow_circle: | Rough process view, End Process working |
 | Paint | :orange_circle: | UI scaffolded only - not included in build targets |
